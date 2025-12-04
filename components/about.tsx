@@ -97,14 +97,14 @@ export function About() {
   // 기본 데이터
   const defaultInfo = {
     title: "소개",
-    subtitle: "당신의 전문성과 열정을 소개해주세요.",
+    subtitle: " ",
     background: {"image":"","video":"","color":"","opacity":0.1},
-    experienceCards: [{"icon":"briefcase","title":"회사명","period":"2020 - 현재","description":"직무 및 역할"},{"icon":"graduation","title":"학교명","period":"2016 - 2020","description":"전공 및 학위"},{"icon":"award","title":"자격증/수상","period":"2021","description":"설명을 입력하세요"}],
-    skills: [{"icon":"code","title":"프론트엔드 개발","description":"React, TypeScript, Next.js를 활용한 모던 웹 개발"},{"icon":"database","title":"백엔드 개발","description":"Node.js, Python, 데이터베이스 설계 및 구현"},{"icon":"palette","title":"UI/UX 디자인","description":"사용자 중심의 인터페이스 디자인"}],
-    storyTitle: "나의 이야기",
-    story: ["저는 기술을 통해 사람들의 삶을 더 편리하고 의미 있게 만드는 일에 열정을 가지고 있습니다.","다양한 프로젝트를 통해 문제 해결 능력과 창의적인 사고를 키워왔으며, 팀원들과의 협업을 통해 함께 성장하는 가치를 배웠습니다.","앞으로도 지속적인 학습과 도전을 통해 더 나은 개발자가 되기 위해 노력하겠습니다."],
-    storyImage: "",
-    hobbies: ["📚 독서","☕ 카페 투어","🎨 전시회 관람","✈️ 여행"]
+    experienceCards: [{"icon":"graduation","title":"단국대학교","period":"2019.03~2026.02(졸업예정)","description":"부동산학 "},{"icon":"book","title":"투자자산운용사","period":"2023.02","description":"자격증"},{"icon":"book","title":"공인중개사","period":"2023.12","description":"자격증"},{"icon":"book","title":"전산회계","period":"2024.01","description":"자격증"},{"icon":"book","title":"어학점수","period":"TOEIC:895, TOEIC Speaking: IH","description":"어학"},{"icon":"trophy","title":"학회 학술제 최우수상 ","period":"2025.06","description":"수상"},{"icon":"heart","title":"헌혈 유공장","period":"2024.10","description":"봉사"},{"icon":"target","title":"도시계획부동산학회 URID","period":"2025.03~06","description":"부원"},{"icon":"target","title":"RE-UP 축구동아리","period":"2019~2025","description":"센터백"}],
+    skills: [],
+    storyTitle: "안녕하세요.",
+    story: ["김아론입니다.\n저는 목표를 세우면 꾸준히 밀어붙이는 스타일로, 선택한 분야를 제대로 이해하기 위해 시간을 아끼지 않는 사람입니다. 관심 있는 분야는 끝까지 파고들며, 필요하면 새로운 공부도 겁내지 않고 시작해왔습니다. 앞으로도 지금처럼 성실하게 배우고 발전하며 제 길을 만들어가고자 합니다. 감사합니다."],
+    storyImage: "/uploads/about-image-1764835324974.jpg",
+    hobbies: ["📚 독서","🎨 전시회 관람","✈️ 여행","🎬 영화 감상"]
   }
   
   const [aboutInfo, setAboutInfo] = useState(defaultInfo)

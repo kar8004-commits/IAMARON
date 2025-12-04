@@ -17,13 +17,8 @@ export function Projects() {
     subtitle: "프로젝트",
     initialDisplay: 6,
     loadMoreCount: 3,
-    background: {
-      image: "",
-      video: "",
-      color: "",
-      opacity: 0.1
-    },
-    projects: [] as Array<{ image: string; video?: string; title: string; description: string }>
+    background: {"image":"","video":"","color":"","opacity":0.1},
+    projects: [{"image":"/uploads/project-1764833373576-1764833373896.jpg","video":"","title":"부동산 개발 계획서","description":"개발 IM 프로젝트"},{"image":"/uploads/project-1764833652075-1764833652113.jpg","video":"","title":"경매 권리분석 ","description":"경매 물건 법률적 문제에 대해 분석"},{"image":"/uploads/project-1764833729720-1764833729736.jpg","video":"","title":"실물 IM 프로젝트","description":"입지분석, 개발 가능성, 거래사례 비교, 임차인 구성 등 리츠 자산의 핵심 고려사항을 면밀히 조사하고, 임대료, 공실률, 유지보수비 등을 반영한 수지분석표를 구성하여 자산의 수익구조와 리스크를 다각도로 분석"},{"image":"/uploads/project-1764833783290-1764833783310.jpg","video":"","title":"경매 컨설팅 프로젝트","description":"경매 물건에 대해 분석하고 예상 수익 내용 등의 보고서를 작성"},{"image":"/uploads/project-1764833950720-1764833951014.jpg","video":"","title":"오피스 시장 리서치 ","description":"권역별 시장 리서치(GBD오피스)를 수행\nCap rate, 공실률, 임대료 추이 등 객관적 수치를 기반으로 오피스 시장의 투자 타당성을 평가\n"}] as Array<{ image: string; video?: string; title: string; description: string }>
   }
 
   const [projectsInfo, setProjectsInfo] = useState(defaultInfo)
